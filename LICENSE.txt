@@ -1,0 +1,16 @@
+z4xfer - disk browser / file transfer tool for the Akai Z4 sampler.
+
+Copyright (C) 2026 z4xfer contributors
+
+This program is free software; you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the Free
+Software Foundation; either version 2 of the License, or (at your option)
+any later version.
+
+The USB/SysEx protocol knowledge used here is derived from the GPL project
+"aksy" by Walco van Loon (Copyright (C) 2005-2007 Walco van Loon); see
+NOTICE-aksy.txt. The full GPL text is at https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE.
