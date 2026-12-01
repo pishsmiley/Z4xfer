@@ -3,7 +3,7 @@
 Lets you see the disks and folders on a Z4 over USB and copy files to and from
 your PC (drag and drop, or the Copy buttons).
 
-## IMPORTANT: Only tested briefly on one machine. Use at own risk.
+## IMPORTANT: Only tested briefly on one machine. Use at own risk. Written by Claude.
 
 This program was written from a protocol description derived from the open
 source project **aksy** by Walco van Loon, and tested only against a software
